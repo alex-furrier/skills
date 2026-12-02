@@ -12,7 +12,7 @@ Help an unfamiliar reviewer understand the final change with the fewest useful w
 ## Happy path
 
 1. Select **Draft**, **Improve**, or **Audit**. Establish base and head and read the complete practical final diff first. Reuse relevant repository instructions and originating task, issue, implementation context, and actual validation already present; for an existing PR, include its title, body and scope-changing comments. Follow the source-first path below.
-2. Treat commits and existing copy as claims, not truth. Do not invent intent, impact, risk, results, rollout state, issue links, or metrics. Ask for author context when it materially changes the body.
+2. Treat commits and existing copy as claims, not truth. Do not invent intent, impact, risk, results, rollout state, issue links, or metrics. Ask for author context when it materially changes the body. Write for teammates who never saw the agent session: never carry internal planning labels (such as `Branch A`), board or spike card IDs, or session orchestration jargon into the body.
 3. Draft or improve the required contract below. Keep it proportional: usually under 120 words for a local obvious change, 300 for medium behavior/workflow work, and 500 for cross-system or migration work. These are ceilings, not targets.
 4. Run Writing Check on the exact final candidate and separately verify this skill’s semantic duties. Return the body (or audit), not a Git/GitHub mutation.
 
